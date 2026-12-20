@@ -1,0 +1,3 @@
+ASXAR loads skin and brawler artwork from community CDN endpoints at runtime.
+No proprietary game asset binaries are bundled in this project archive.
+See the project README.md for source references and attribution notes.
